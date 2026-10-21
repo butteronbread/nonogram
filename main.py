@@ -530,7 +530,7 @@ def setupShop():
                                                    (w*0.18, w*0.18)))
         ogShopItemImgs.append(pygame.image.load(os.path.join(DIRECTORY, f"assets/images/shop/{i}.png")))
 
-    shopItemPrice = [300, 100, 500, 300, 1200, 1000, 1000, 200, 200, 300, 300, 200, 500, 200, 200, 1200, 600]
+    shopItemPrice = [300, 100, 500, 300, 1200, 500, 1000, 200, 200, 300, 300, 200, 500, 200, 200, 1200, 600]
 
     return shopBg, shopPage, shopItemRects, shopItemImgs, ogShopItemImgs, shopItemPrice
 
@@ -1772,7 +1772,7 @@ async def main():
                       or scaleButton.get_pressed()\
                         or rotateButton.get_pressed()\
                              or flipButton.get_pressed():
-                    print( scaleButton.get_pressed(), rotateButton.get_pressed(), flipButton.get_pressed())
+
                     if not down:
                         moveItem.append(i)
 
