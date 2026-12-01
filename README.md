@@ -2,7 +2,7 @@
 
 **Collect sand dollars. Solve puzzles. Build your dream beach.**
 
-Grids and Grains is a creative blend of logic puzzles and customization—solve nonograms to earn sand dollars, then spend them on decorations to personalize your very own beach paradise.
+Play here: https://5butteronbread.itch.io/grids-and-grains
 
 ---
 
